@@ -1,0 +1,275 @@
+/* BookWorker.css - Fixed Z-Index Issues */
+.book-worker-container {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  position: relative;
+  z-index: 1;
+}
+
+/* Header Styles */
+.book-worker-header {
+  background: linear-gradient(135deg, #3498db 0%, #2c3e50 100%) !important;
+  border-radius: 16px !important;
+  position: relative;
+  z-index: 2;
+}
+
+.workers-count {
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Search Section */
+.input-group-lg .input-group-text {
+  border-radius: 12px 0 0 12px;
+}
+
+.input-group-lg .form-control {
+  border-radius: 0 12px 12px 0;
+}
+
+/* Worker Card Styles */
+.worker-card {
+  border-radius: 16px !important;
+  transition: all 0.3s ease;
+  overflow: hidden;
+  position: relative;
+  z-index: 1;
+}
+
+.hover-lift:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15) !important;
+}
+
+.worker-avatar-container {
+  position: relative;
+}
+
+.worker-avatar {
+  width: 70px;
+  height: 70px;
+  border-radius: 12px;
+  object-fit: cover;
+  border: 3px solid #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.worker-status {
+  position: absolute;
+  bottom: 2px;
+  right: 2px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 2px solid white;
+}
+
+.worker-name {
+  color: #2c3e50;
+  font-size: 1.1rem;
+}
+
+.worker-role {
+  font-size: 0.9rem;
+}
+
+.worker-skills {
+  font-size: 0.75rem;
+  padding: 0.25rem 0.5rem;
+}
+
+/* Distance Badges */
+.distance-badge {
+  padding: 0.25rem 0.5rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.distance-badge.very-close {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.distance-badge.close {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.distance-badge.moderate {
+  background-color: #ffeaa7;
+  color: #856404;
+}
+
+.distance-badge.far {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+.distance-badge.unknown {
+  background-color: #e9ecef;
+  color: #6c757d;
+}
+
+/* Rating Styles */
+.rating-stars {
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+}
+
+.rating-text {
+  font-size: 0.75rem;
+  margin-left: 0.5rem;
+  color: #6c757d;
+}
+
+/* Book Button */
+.book-btn {
+  border-radius: 12px !important;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.book-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(52, 152, 219, 0.4);
+}
+
+/* Modal Styles - FIXED Z-INDEX */
+.modal {
+  z-index: 1060 !important; /* Higher than sticky navigation */
+}
+
+.modal-backdrop {
+  z-index: 1050 !important;
+}
+
+.modal-content {
+  border-radius: 20px !important;
+  border: none;
+  z-index: 1061 !important;
+}
+
+.modal-header {
+  border-radius: 20px 20px 0 0 !important;
+  background: linear-gradient(135deg, #3498db 0%, #2c3e50 100%) !important;
+  position: relative;
+  z-index: 1062;
+}
+
+.modal-body {
+  max-height: 70vh;
+  overflow-y: auto;
+}
+
+.modal-footer {
+  border-radius: 0 0 20px 20px !important;
+  position: relative;
+  z-index: 1062;
+}
+
+/* Ensure modal dialog has proper z-index */
+.modal-dialog {
+  z-index: 1061 !important;
+}
+
+/* Form Styles */
+.form-control, .form-select {
+  border-radius: 12px;
+  border: 2px solid #e9ecef;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: #3498db;
+  box-shadow: 0 0 0 0.2rem rgba(52, 152, 219, 0.25);
+}
+
+.form-control-lg {
+  padding: 0.75rem 1rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .worker-avatar {
+    width: 60px;
+    height: 60px;
+  }
+  
+  .worker-name {
+    font-size: 1rem;
+  }
+  
+  .book-worker-header .card-body {
+    text-align: center;
+    padding: 2rem 1rem !important;
+  }
+  
+  .workers-count {
+    margin-top: 1rem;
+  }
+  
+  .modal-dialog {
+    margin: 1rem;
+  }
+  
+  .modal-body {
+    max-height: 60vh;
+  }
+}
+
+@media (max-width: 576px) {
+  .worker-card .card-body {
+    padding: 1.5rem !important;
+  }
+  
+  .worker-avatar {
+    width: 50px;
+    height: 50px;
+  }
+  
+  .modal-body {
+    max-height: 50vh;
+    padding: 1rem !important;
+  }
+}
+
+/* Loading Animation */
+.spinner-border {
+  border-width: 0.2em;
+}
+
+/* Empty State */
+.bi-person-x {
+  opacity: 0.5;
+}
+
+/* Smooth transitions */
+.worker-card,
+.book-btn,
+.form-control,
+.modal-content {
+  transition: all 0.3s ease;
+}
+
+/* Focus states for accessibility */
+.book-btn:focus,
+.form-control:focus,
+.form-select:focus {
+  outline: 2px solid #3498db;
+  outline-offset: 2px;
+}
+
+/* Sticky navigation override */
+.sticky-top {
+  z-index: 1020 !important; /* Lower than modal */
+}
+
+.navigation-section {
+  z-index: 1020 !important; /* Lower than modal */
+}
+
+/* Ensure body doesn't scroll when modal is open */
+body.modal-open {
+  overflow: hidden;
+}
